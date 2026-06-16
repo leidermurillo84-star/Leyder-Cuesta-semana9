@@ -1,0 +1,3 @@
+PS C:\Users\USUARIO\semana9> node server.js
+Servidor ejecutándose en puerto 3000
+

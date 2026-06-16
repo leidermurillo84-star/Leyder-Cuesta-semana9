@@ -1,0 +1,14 @@
+1. SISTEMA OPERATIVO:
+Constituye la norma fundamental e infraestructura base que administra los recursos de hardware de la máquina. Su función es otorgar el entorno regulatorio y los permisos necesarios para que las aplicaciones de backend puedan ejecutarse y acceder a la red.
+
+2. NODE.JS:
+Se define como el entorno de ejecución en tiempo de rea el cual dota al sistema de la capacidad legal y técnica de interpretar código JavaScript del lado del servidor. Actúa como el motor principal que procesa la lógica del negocio de manera asíncrona y eficiente.
+
+3. APLICACIÓN SERVER.JS:
+Representa el cuerpo normativo o script principal desarrollado por el programador donde se tipifican las reglas del backend. Su función imperativa es inicializar el framework, declarar las rutas de acceso y coordinar el flujo de peticiones y respuestas HTTP.
+
+4. PUERTO:
+Funciona como el canal virtual específico o ventanilla única de comunicación asignada dentro de la interfaz de red del servidor. Su objeto es delimitar la dirección exacta por donde ingresarán y saldrán de manera exclusiva los flujos de datos del cliente.
+
+5. LOGS:
+Constituyen la bitácora registral e histórica del servidor que asienta cronológicamente cada suceso y mutación del sistema. 
